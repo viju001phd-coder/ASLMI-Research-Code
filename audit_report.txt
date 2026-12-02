@@ -1,0 +1,183 @@
+
+## Table 2: default  (R = 20)
+  Mean               bias 0.084 (0.006) | rmse 1.043 (0.009) | cover 0.770 (0.039) | f1 — | ASLMI lower 20/20, exact p = 1.907e-06, zeros 0
+  MICE               bias 0.074 (0.004) | rmse 1.031 (0.012) | cover 0.930 (0.022) | f1 — | ASLMI lower 20/20, exact p = 1.907e-06, zeros 0
+  Lasso-MI (IURR)    bias 0.067 (0.004) | rmse 0.957 (0.015) | cover 0.940 (0.026) | f1 0.355 (0.012) | ASLMI lower 20/20, exact p = 1.907e-06, zeros 0
+  DURR               bias 0.066 (0.004) | rmse 0.915 (0.013) | cover 0.930 (0.022) | f1 0.125 (0.003) | ASLMI lower 20/20, exact p = 1.907e-06, zeros 0
+  Elastic Net-MI     bias 0.067 (0.004) | rmse 0.931 (0.012) | cover 0.920 (0.022) | f1 0.100 (0.002) | ASLMI lower 20/20, exact p = 1.907e-06, zeros 0
+  MissForest         bias 0.077 (0.005) | rmse 0.958 (0.009) | cover 0.800 (0.041) | f1 — | ASLMI lower 20/20, exact p = 1.907e-06, zeros 0
+  ASLMI (ridge refit) bias 0.062 (0.004) | rmse 0.780 (0.011) | cover 0.960 (0.018) | f1 0.505 (0.009)
+
+## Table 2: GAIN on first 5 datasets  (R = 5)
+  GAIN               bias 0.099 (0.014) | rmse 1.336 (0.033) | cover 0.840 (0.075) | f1 — | ASLMI lower 5/5, exact p = 0.0625, zeros 0
+  ASLMI (ridge refit) bias 0.057 (0.005) | rmse 0.815 (0.020) | cover 0.960 (0.040) | f1 0.498 (0.013)
+
+## Table 3: linear  (R = 8)
+  Lasso-MI (IURR)    rmse 0.719 (0.016) | cover 0.925 (0.037) | f1 0.400 (0.020) | ASLMI lower 2/8, exact p = 0.1094, zeros 0
+  DURR               rmse 0.712 (0.012) | cover 0.925 (0.037) | f1 0.168 (0.003) | ASLMI lower 1/8, exact p = 0.01562, zeros 0
+  MissForest         rmse 0.932 (0.016) | cover 0.850 (0.063) | f1 — | ASLMI lower 8/8, exact p = 0.007812, zeros 0
+  MICE               rmse 0.900 (0.017) | cover 0.875 (0.065) | f1 — | ASLMI lower 8/8, exact p = 0.007812, zeros 0
+  ASLMI (ridge refit) rmse 0.768 (0.011) | cover 0.950 (0.033) | f1 0.524 (0.008)
+
+## Table 3: sinusoidal  (R = 8)
+  Lasso-MI (IURR)    rmse 1.122 (0.017) | cover 0.975 (0.025) | f1 0.090 (0.020) | ASLMI lower 8/8, exact p = 0.007812, zeros 0
+  DURR               rmse 1.115 (0.017) | cover 0.975 (0.025) | f1 0.071 (0.006) | ASLMI lower 8/8, exact p = 0.007812, zeros 0
+  MissForest         rmse 0.960 (0.010) | cover 0.900 (0.053) | f1 — | ASLMI lower 8/8, exact p = 0.007812, zeros 0
+  MICE               rmse 1.086 (0.015) | cover 0.975 (0.025) | f1 — | ASLMI lower 8/8, exact p = 0.007812, zeros 0
+  ASLMI (ridge refit) rmse 0.847 (0.018) | cover 0.925 (0.053) | f1 0.532 (0.012)
+
+## Table 3: polynomial  (R = 10)
+  Lasso-MI (IURR)    rmse 1.156 (0.020) | cover 0.900 (0.045) | f1 0.265 (0.015) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  DURR               rmse 1.134 (0.018) | cover 0.900 (0.045) | f1 0.112 (0.005) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MissForest         rmse 0.989 (0.012) | cover 0.820 (0.055) | f1 — | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MICE               rmse 1.115 (0.011) | cover 0.960 (0.027) | f1 — | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  ASLMI (ridge refit) rmse 0.822 (0.019) | cover 0.940 (0.043) | f1 0.548 (0.013)
+
+## Table 3: step  (R = 10)
+  Lasso-MI (IURR)    rmse 1.046 (0.024) | cover 0.920 (0.033) | f1 0.327 (0.018) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  DURR               rmse 1.017 (0.014) | cover 0.920 (0.033) | f1 0.108 (0.004) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MissForest         rmse 0.946 (0.018) | cover 0.840 (0.050) | f1 — | ASLMI lower 8/10, exact p = 0.02734, zeros 0
+  MICE               rmse 1.094 (0.014) | cover 0.900 (0.045) | f1 — | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  ASLMI (ridge refit) rmse 0.908 (0.016) | cover 0.940 (0.031) | f1 0.390 (0.013)
+
+## Table 3: interactions  (R = 10)
+  Lasso-MI (IURR)    rmse 1.148 (0.021) | cover 0.920 (0.033) | f1 0.187 (0.022) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  DURR               rmse 1.126 (0.022) | cover 0.920 (0.033) | f1 0.085 (0.003) | ASLMI lower 7/10, exact p = 0.02734, zeros 0
+  MissForest         rmse 1.032 (0.014) | cover 0.840 (0.058) | f1 — | ASLMI lower 2/10, exact p = 0.03711, zeros 0
+  MICE               rmse 1.123 (0.019) | cover 0.960 (0.027) | f1 — | ASLMI lower 8/10, exact p = 0.01953, zeros 0
+  ASLMI (ridge refit) rmse 1.071 (0.016) | cover 0.980 (0.020) | f1 0.245 (0.015)
+
+## Table 7: 10% MAR  (R = 10)
+  Lasso-MI (IURR)    bias 0.058 (0.006) | rmse 0.953 (0.034) | cover 0.940 (0.031) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  DURR               bias 0.059 (0.005) | rmse 0.912 (0.029) | cover 0.940 (0.031) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MissForest         bias 0.062 (0.004) | rmse 0.962 (0.019) | cover 0.940 (0.031) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MICE               bias 0.063 (0.005) | rmse 1.056 (0.026) | cover 0.940 (0.031) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  ASLMI (ridge refit) bias 0.058 (0.005) | rmse 0.753 (0.012) | cover 0.960 (0.027)
+
+## Table 7: 40% MAR  (R = 10)
+  Lasso-MI (IURR)    bias 0.080 (0.007) | rmse 0.959 (0.017) | cover 0.900 (0.033) | ASLMI lower 9/10, exact p = 0.005859, zeros 0
+  DURR               bias 0.092 (0.008) | rmse 0.943 (0.016) | cover 0.920 (0.044) | ASLMI lower 9/10, exact p = 0.009766, zeros 0
+  MissForest         bias 0.133 (0.012) | rmse 0.990 (0.011) | cover 0.420 (0.076) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MICE               bias 0.130 (0.012) | rmse 1.095 (0.011) | cover 0.600 (0.060) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  ASLMI (ridge refit) bias 0.094 (0.006) | rmse 0.868 (0.019) | cover 0.980 (0.020)
+
+## Table 7: 20% MCAR  (R = 10)
+  Lasso-MI (IURR)    bias 0.070 (0.006) | rmse 0.927 (0.020) | cover 0.960 (0.027) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  DURR               bias 0.070 (0.007) | rmse 0.898 (0.024) | cover 0.960 (0.027) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MissForest         bias 0.069 (0.007) | rmse 0.917 (0.021) | cover 0.860 (0.043) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MICE               bias 0.073 (0.007) | rmse 1.015 (0.020) | cover 0.980 (0.020) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  ASLMI (ridge refit) bias 0.067 (0.006) | rmse 0.756 (0.021) | cover 0.960 (0.027)
+
+## Table 7: 20% MNAR  (R = 10)
+  Lasso-MI (IURR)    bias 0.122 (0.011) | rmse 1.159 (0.027) | cover 0.660 (0.067) | ASLMI lower 8/10, exact p = 0.009766, zeros 0
+  DURR               bias 0.140 (0.011) | rmse 1.187 (0.026) | cover 0.480 (0.068) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MissForest         bias 0.183 (0.011) | rmse 1.342 (0.017) | cover 0.180 (0.063) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MICE               bias 0.173 (0.012) | rmse 1.360 (0.019) | cover 0.340 (0.067) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  ASLMI (ridge refit) bias 0.119 (0.011) | rmse 1.043 (0.037) | cover 0.660 (0.090)
+
+## Table 4: p = 500, n = 200  (R = 20)
+  MICE               bias 0.086 (0.006) | rmse 1.103 (0.009) | cover 0.870 (0.030) | f1 — | ASLMI lower 20/20, exact p = 1.907e-06, zeros 0
+  DURR               bias 0.071 (0.005) | rmse 0.906 (0.014) | cover 0.920 (0.022) | f1 0.087 (0.002) | ASLMI lower 19/20, exact p = 3.815e-06, zeros 0
+  MissForest         bias 0.089 (0.006) | rmse 0.992 (0.010) | cover 0.730 (0.044) | f1 — | ASLMI lower 20/20, exact p = 1.907e-06, zeros 0
+  ASLMI (ridge refit) bias 0.073 (0.005) | rmse 0.813 (0.012) | cover 0.920 (0.022) | f1 0.410 (0.009)
+
+## Table 4: p = 1000, n = 100  (R = 10)
+  MICE               bias 0.108 (0.012) | rmse 1.116 (0.022) | cover 0.880 (0.033) | f1 — | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  DURR               bias 0.108 (0.012) | rmse 0.927 (0.027) | cover 0.840 (0.058) | f1 0.089 (0.005) | ASLMI lower 2/10, exact p = 0.1309, zeros 0
+  MissForest         bias 0.108 (0.012) | rmse 0.997 (0.013) | cover 0.840 (0.058) | f1 — | ASLMI lower 8/10, exact p = 0.01953, zeros 0
+  ASLMI (ridge refit) bias 0.110 (0.013) | rmse 0.950 (0.019) | cover 0.900 (0.033) | f1 0.200 (0.015)
+
+## Table 4: p = 2000, n = 150  (R = 5)
+  MICE               bias 0.103 (0.013) | rmse 1.160 (0.034) | cover 0.760 (0.040) | f1 — | ASLMI lower 5/5, exact p = 0.0625, zeros 0
+  DURR               bias 0.104 (0.018) | rmse 0.946 (0.020) | cover 0.720 (0.080) | f1 0.068 (0.005) | ASLMI lower 1/5, exact p = 0.1875, zeros 0
+  MissForest         bias 0.106 (0.016) | rmse 1.057 (0.025) | cover 0.760 (0.040) | f1 — | ASLMI lower 5/5, exact p = 0.0625, zeros 0
+  ASLMI (ridge refit) bias 0.100 (0.017) | rmse 0.972 (0.025) | cover 0.840 (0.075) | f1 0.222 (0.020)
+
+## Table 11: semi-synthetic  (R = 10)
+  Lasso-MI (IURR)    bias 0.068 (0.006) | rmse 1.210 (0.052) | cover 0.800 (0.042) | f1 0.204 (0.017) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  DURR               bias 0.071 (0.006) | rmse 1.212 (0.047) | cover 0.820 (0.055) | f1 0.149 (0.008) | ASLMI lower 10/10, exact p = 0.001953, zeros 0
+  MissForest         bias 0.049 (0.004) | rmse 1.020 (0.043) | cover 0.840 (0.058) | f1 — | ASLMI lower 7/10, exact p = 0.8457, zeros 0
+  MICE               bias 0.063 (0.006) | rmse 1.187 (0.050) | cover 0.800 (0.052) | f1 — | ASLMI lower 9/10, exact p = 0.003906, zeros 0
+  ASLMI (ridge refit) bias 0.046 (0.005) | rmse 1.021 (0.041) | cover 0.960 (0.040) | f1 0.280 (0.010)
+
+## Tables 9 and 10: real data, mean (SE over maskings)
+
+WDBC RMSE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI           GAIN Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                                
+0.1          0.351 (0.003)  0.349 (0.006)  0.350 (0.006)  0.480 (0.013)   0.343 (0.010)  0.342 (0.005)  0.983 (0.008)  0.416 (0.004)
+0.2          0.434 (0.012)  0.399 (0.006)  0.399 (0.006)  0.549 (0.012)   0.401 (0.005)  0.404 (0.007)  1.026 (0.008)  0.487 (0.008)
+0.3          0.459 (0.007)  0.425 (0.004)  0.425 (0.004)  0.577 (0.011)   0.428 (0.007)  0.434 (0.004)  1.007 (0.010)  0.501 (0.011)
+
+WDBC MAE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI           GAIN Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                                
+0.1          0.208 (0.001)  0.202 (0.001)  0.203 (0.001)  0.313 (0.007)   0.202 (0.002)  0.203 (0.001)  0.749 (0.007)  0.249 (0.001)
+0.2          0.243 (0.006)  0.230 (0.003)  0.230 (0.003)  0.342 (0.006)   0.234 (0.003)  0.233 (0.005)  0.757 (0.004)  0.275 (0.003)
+0.3          0.264 (0.002)  0.254 (0.003)  0.254 (0.003)  0.358 (0.005)   0.258 (0.004)  0.259 (0.001)  0.750 (0.006)  0.289 (0.004)
+
+WDBC ACCURACY (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI           GAIN Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                                
+0.1          0.977 (0.000)  0.977 (0.000)  0.977 (0.000)  0.975 (0.001)   0.976 (0.001)  0.976 (0.001)  0.972 (0.003)  0.977 (0.001)
+0.2          0.969 (0.002)  0.970 (0.002)  0.970 (0.002)  0.970 (0.001)   0.970 (0.002)  0.971 (0.003)  0.964 (0.003)  0.973 (0.002)
+0.3          0.970 (0.001)  0.971 (0.002)  0.970 (0.002)  0.969 (0.001)   0.967 (0.001)  0.969 (0.001)  0.957 (0.001)  0.971 (0.002)
+
+SPECTF RMSE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI           GAIN Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                                
+0.1          0.680 (0.014)  0.656 (0.007)  0.655 (0.006)  0.712 (0.013)   0.694 (0.006)  0.686 (0.002)  0.990 (0.010)  0.664 (0.006)
+0.2          0.660 (0.008)  0.636 (0.008)  0.635 (0.008)  0.691 (0.002)   0.673 (0.007)  0.661 (0.011)  0.974 (0.019)  0.651 (0.013)
+0.3          0.713 (0.004)  0.685 (0.010)  0.684 (0.009)  0.752 (0.006)   0.704 (0.009)  0.708 (0.008)  1.022 (0.004)  0.702 (0.003)
+
+SPECTF MAE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI           GAIN Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                                
+0.1          0.470 (0.010)  0.461 (0.006)  0.461 (0.005)  0.494 (0.007)   0.485 (0.008)  0.480 (0.003)  0.711 (0.011)  0.465 (0.003)
+0.2          0.473 (0.005)  0.455 (0.007)  0.455 (0.008)  0.488 (0.003)   0.484 (0.008)  0.478 (0.006)  0.705 (0.009)  0.463 (0.008)
+0.3          0.499 (0.003)  0.487 (0.003)  0.486 (0.003)  0.525 (0.001)   0.506 (0.005)  0.509 (0.004)  0.725 (0.004)  0.488 (0.002)
+
+SPECTF ACCURACY (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI           GAIN Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                                
+0.1          0.797 (0.008)  0.792 (0.004)  0.793 (0.003)  0.797 (0.003)   0.797 (0.008)  0.795 (0.007)  0.797 (0.006)  0.800 (0.004)
+0.2          0.791 (0.003)  0.791 (0.003)  0.789 (0.006)  0.792 (0.004)   0.792 (0.005)  0.791 (0.007)  0.788 (0.013)  0.792 (0.011)
+0.3          0.787 (0.012)  0.790 (0.005)  0.790 (0.005)  0.793 (0.010)   0.783 (0.007)  0.784 (0.004)  0.784 (0.001)  0.799 (0.007)
+
+AIR RMSE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI           GAIN Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                                
+0.1          0.246 (0.010)  0.224 (0.011)  0.224 (0.011)  0.311 (0.006)   0.233 (0.009)  0.227 (0.009)  0.986 (0.004)  0.261 (0.009)
+0.2          0.261 (0.006)  0.232 (0.004)  0.232 (0.004)  0.331 (0.008)   0.240 (0.003)  0.235 (0.002)  1.006 (0.017)  0.279 (0.008)
+0.3          0.279 (0.006)  0.241 (0.004)  0.241 (0.004)  0.379 (0.006)   0.249 (0.005)  0.245 (0.003)  0.999 (0.004)  0.296 (0.006)
+
+AIR MAE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI           GAIN Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                                
+0.1          0.154 (0.004)  0.141 (0.004)  0.141 (0.004)  0.183 (0.002)   0.150 (0.003)  0.146 (0.003)  0.728 (0.004)  0.155 (0.004)
+0.2          0.161 (0.002)  0.148 (0.001)  0.148 (0.001)  0.194 (0.003)   0.156 (0.001)  0.154 (0.001)  0.745 (0.009)  0.163 (0.004)
+0.3          0.169 (0.002)  0.155 (0.001)  0.155 (0.001)  0.225 (0.001)   0.163 (0.002)  0.161 (0.001)  0.738 (0.001)  0.171 (0.002)
+
+GENE RMSE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                 
+0.1          0.951 (0.017)  0.952 (0.013)  0.952 (0.013)   1.008 (0.018)  0.942 (0.021)  1.014 (0.012)  0.889 (0.007)
+0.2          0.934 (0.008)  0.929 (0.009)  0.931 (0.009)   0.983 (0.023)  0.932 (0.010)  1.010 (0.005)  0.876 (0.006)
+0.3          0.936 (0.002)  0.930 (0.006)  0.931 (0.005)   0.990 (0.008)  0.936 (0.006)  0.999 (0.003)  0.872 (0.004)
+
+GENE MAE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR Elastic Net-MI Lasso-MI (IURR)           MICE           Mean     MissForest
+rate                                                                                                                 
+0.1          0.731 (0.022)  0.729 (0.009)  0.730 (0.009)   0.771 (0.012)  0.735 (0.020)  0.819 (0.013)  0.701 (0.011)
+0.2          0.713 (0.007)  0.711 (0.010)  0.713 (0.009)   0.753 (0.016)  0.723 (0.008)  0.808 (0.004)  0.687 (0.004)
+0.3          0.727 (0.002)  0.716 (0.003)  0.717 (0.003)   0.757 (0.004)  0.735 (0.003)  0.805 (0.001)  0.691 (0.001)
+
+GENEFULL RMSE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR           MICE           Mean     MissForest
+rate                                                                                  
+0.2          0.868 (0.006)  0.846 (0.005)  0.914 (0.005)  1.009 (0.004)  0.835 (0.004)
+
+GENEFULL MAE (maskings per cell: [3])
+method ASLMI (ridge refit)           DURR           MICE           Mean     MissForest
+rate                                                                                  
+0.2          0.667 (0.003)  0.650 (0.004)  0.708 (0.007)  0.831 (0.003)  0.662 (0.004)

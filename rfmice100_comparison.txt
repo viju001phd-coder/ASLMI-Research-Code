@@ -1,0 +1,203 @@
+SIMULATIONS: mean (Monte Carlo SE); paired exact Wilcoxon test of RMSE, ASLMI vs RF-MICE
+
+== default  (R = 20)
+   ASLMI      RMSE 0.780 (0.011)  bias 0.062  coverage 0.960 (0.018)
+   RF-MICE    RMSE 0.958 (0.009)  bias 0.073  coverage 0.870 (0.036)  width 0.283
+   MissForest RMSE 0.958 (0.009)  bias 0.077  coverage 0.800 (0.041)
+   DURR       RMSE 0.915 (0.013)  bias 0.066  coverage 0.930 (0.022)
+   ASLMI lower RMSE than RF-MICE in 20/20; relative +18.6%; p = 1.91e-06
+
+== rate10  (R = 10)
+   ASLMI      RMSE 0.753 (0.012)  bias 0.058  coverage 0.960 (0.027)
+   RF-MICE    RMSE 0.944 (0.023)  bias 0.060  coverage 0.940 (0.031)  width 0.277
+   MissForest RMSE 0.962 (0.019)  bias 0.062  coverage 0.940 (0.031)
+   DURR       RMSE 0.912 (0.029)  bias 0.059  coverage 0.940 (0.031)
+   ASLMI lower RMSE than RF-MICE in 10/10; relative +20.3%; p = 0.00195
+
+== rate40  (R = 10)
+   ASLMI      RMSE 0.868 (0.019)  bias 0.094  coverage 0.980 (0.020)
+   RF-MICE    RMSE 1.007 (0.012)  bias 0.125  coverage 0.600 (0.079)  width 0.317
+   MissForest RMSE 0.990 (0.011)  bias 0.133  coverage 0.420 (0.076)
+   DURR       RMSE 0.943 (0.016)  bias 0.092  coverage 0.920 (0.044)
+   ASLMI lower RMSE than RF-MICE in 10/10; relative +13.8%; p = 0.00195
+
+== mcar20  (R = 10)
+   ASLMI      RMSE 0.756 (0.021)  bias 0.067  coverage 0.960 (0.027)
+   RF-MICE    RMSE 0.928 (0.020)  bias 0.069  coverage 0.940 (0.043)  width 0.285
+   MissForest RMSE 0.917 (0.021)  bias 0.069  coverage 0.860 (0.043)
+   DURR       RMSE 0.898 (0.024)  bias 0.070  coverage 0.960 (0.027)
+   ASLMI lower RMSE than RF-MICE in 10/10; relative +18.5%; p = 0.00195
+
+== mnar20  (R = 10)
+   ASLMI      RMSE 1.043 (0.037)  bias 0.119  coverage 0.660 (0.090)
+   RF-MICE    RMSE 1.317 (0.020)  bias 0.173  coverage 0.260 (0.067)  width 0.260
+   MissForest RMSE 1.342 (0.017)  bias 0.183  coverage 0.180 (0.063)
+   DURR       RMSE 1.187 (0.026)  bias 0.140  coverage 0.480 (0.068)
+   ASLMI lower RMSE than RF-MICE in 10/10; relative +20.9%; p = 0.00195
+
+== linear  (R = 8)
+   ASLMI      RMSE 0.768 (0.011)  bias 0.070  coverage 0.950 (0.033)
+   RF-MICE    RMSE 0.944 (0.018)  bias 0.076  coverage 0.875 (0.053)  width 0.290
+   MissForest RMSE 0.932 (0.016)  bias 0.077  coverage 0.850 (0.063)
+   DURR       RMSE 0.712 (0.012)  bias 0.067  coverage 0.925 (0.037)
+   ASLMI lower RMSE than RF-MICE in 8/8; relative +18.6%; p = 0.00781
+
+== poly  (R = 10)
+   ASLMI      RMSE 0.822 (0.019)  bias 0.071  coverage 0.940 (0.043)
+   RF-MICE    RMSE 1.030 (0.013)  bias 0.078  coverage 0.920 (0.044)  width 0.287
+   MissForest RMSE 0.989 (0.012)  bias 0.076  coverage 0.820 (0.055)
+   DURR       RMSE 1.134 (0.018)  bias 0.079  coverage 0.900 (0.045)
+   ASLMI lower RMSE than RF-MICE in 10/10; relative +20.2%; p = 0.00195
+
+== sin  (R = 8)
+   ASLMI      RMSE 0.847 (0.018)  bias 0.069  coverage 0.925 (0.053)
+   RF-MICE    RMSE 1.016 (0.016)  bias 0.070  coverage 0.950 (0.033)  width 0.291
+   MissForest RMSE 0.960 (0.010)  bias 0.069  coverage 0.900 (0.053)
+   DURR       RMSE 1.115 (0.017)  bias 0.073  coverage 0.975 (0.025)
+   ASLMI lower RMSE than RF-MICE in 8/8; relative +16.7%; p = 0.00781
+
+== step  (R = 10)
+   ASLMI      RMSE 0.908 (0.016)  bias 0.065  coverage 0.940 (0.031)
+   RF-MICE    RMSE 0.922 (0.017)  bias 0.065  coverage 0.900 (0.033)  width 0.283
+   MissForest RMSE 0.946 (0.018)  bias 0.068  coverage 0.840 (0.050)
+   DURR       RMSE 1.017 (0.014)  bias 0.066  coverage 0.920 (0.033)
+   ASLMI lower RMSE than RF-MICE in 7/10; relative +1.5%; p = 0.232
+
+== inter  (R = 10)
+   ASLMI      RMSE 1.071 (0.016)  bias 0.063  coverage 0.980 (0.020)
+   RF-MICE    RMSE 1.055 (0.016)  bias 0.065  coverage 0.900 (0.061)  width 0.287
+   MissForest RMSE 1.032 (0.014)  bias 0.063  coverage 0.840 (0.058)
+   DURR       RMSE 1.126 (0.022)  bias 0.066  coverage 0.920 (0.033)
+   ASLMI lower RMSE than RF-MICE in 5/10; relative -1.5%; p = 0.492
+
+== p500  (R = 20)
+   ASLMI      RMSE 0.813 (0.012)  bias 0.073  coverage 0.920 (0.022)
+   RF-MICE    RMSE 0.968 (0.012)  bias 0.084  coverage 0.870 (0.030)  width 0.285
+   MissForest RMSE 0.992 (0.010)  bias 0.089  coverage 0.730 (0.044)
+   DURR       RMSE 0.906 (0.014)  bias 0.071  coverage 0.920 (0.022)
+   ASLMI lower RMSE than RF-MICE in 20/20; relative +16.0%; p = 1.91e-06
+
+== p1000n100  (R = 10)
+   ASLMI      RMSE 0.950 (0.019)  bias 0.110  coverage 0.900 (0.033)
+   RF-MICE    RMSE 1.022 (0.016)  bias 0.110  coverage 0.860 (0.060)  width 0.411
+   MissForest RMSE 0.997 (0.013)  bias 0.108  coverage 0.840 (0.058)
+   DURR       RMSE 0.927 (0.027)  bias 0.108  coverage 0.840 (0.058)
+   ASLMI lower RMSE than RF-MICE in 10/10; relative +7.0%; p = 0.00195
+
+== p2000n150  (R = 5)
+   ASLMI      RMSE 0.972 (0.025)  bias 0.100  coverage 0.840 (0.075)
+   RF-MICE    RMSE 1.062 (0.021)  bias 0.109  coverage 0.800 (0.063)  width 0.333
+   MissForest RMSE 1.057 (0.025)  bias 0.106  coverage 0.760 (0.040)
+   DURR       RMSE 0.946 (0.020)  bias 0.104  coverage 0.720 (0.080)
+   ASLMI lower RMSE than RF-MICE in 5/5; relative +8.5%; p = 0.0625
+
+== semi_air  (R = 10)
+   ASLMI      RMSE 1.021 (0.041)  bias 0.046  coverage 0.960 (0.040)
+   RF-MICE    RMSE 1.100 (0.044)  bias 0.056  coverage 0.880 (0.053)  width 0.234
+   MissForest RMSE 1.020 (0.043)  bias 0.049  coverage 0.840 (0.058)
+   DURR       RMSE 1.212 (0.047)  bias 0.071  coverage 0.820 (0.055)
+   ASLMI lower RMSE than RF-MICE in 8/10; relative +7.2%; p = 0.00977
+
+COVERAGE STUDIES (50 samples of n = 200): coverage (SE), width, RMSE
+
+== power_MCAR  (R = 50)
+   ASLMI      coverage 0.940 (0.019)  width 0.293  RMSE 0.675
+   RF-MICE    coverage 0.944 (0.019)  width 0.287  RMSE 0.688
+   MissForest coverage 0.932 (0.019)  width 0.268  RMSE 0.620
+   DURR       coverage 0.948 (0.019)  width 0.293  RMSE 0.661
+   MICE       coverage 0.932 (0.019)  width 0.289  RMSE 0.667
+   coverage ASLMI minus RF-MICE: -0.004 (Wilcoxon, normal approximation because of ties: p = 0.564)
+
+== power_MAR  (R = 50)
+   ASLMI      coverage 0.960 (0.018)  width 0.374  RMSE 0.713
+   RF-MICE    coverage 0.840 (0.030)  width 0.325  RMSE 0.772
+   MissForest coverage 0.880 (0.024)  width 0.270  RMSE 0.685
+   DURR       coverage 0.925 (0.019)  width 0.348  RMSE 0.709
+   MICE       coverage 0.895 (0.023)  width 0.308  RMSE 0.705
+   coverage ASLMI minus RF-MICE: +0.120 (Wilcoxon, normal approximation because of ties: p = 0.000354)
+
+== california_MCAR  (R = 50)
+   ASLMI      coverage 0.875 (0.015)  width 0.264  RMSE 0.812
+   RF-MICE    coverage 0.967 (0.012)  width 0.298  RMSE 0.924
+   MissForest coverage 0.825 (0.017)  width 0.227  RMSE 0.764
+   DURR       coverage 0.892 (0.013)  width 0.266  RMSE 0.872
+   MICE       coverage 0.873 (0.014)  width 0.260  RMSE 0.843
+   coverage ASLMI minus RF-MICE: -0.092 (Wilcoxon, normal approximation because of ties: p = 5.86e-05)
+
+== california_MAR  (R = 50)
+   ASLMI      coverage 0.894 (0.018)  width 0.327  RMSE 1.003
+   RF-MICE    coverage 0.816 (0.028)  width 0.335  RMSE 1.076
+   MissForest coverage 0.694 (0.023)  width 0.222  RMSE 0.974
+   DURR       coverage 0.889 (0.015)  width 0.318  RMSE 0.968
+   MICE       coverage 0.857 (0.015)  width 0.275  RMSE 0.983
+   coverage ASLMI minus RF-MICE: +0.078 (Wilcoxon, normal approximation because of ties: p = 0.0252)
+
+REAL DATA: RMSE on masked entries, mean over maskings
+
+== WDBC
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.351  0.349  0.342       0.416    0.469
+0.2     0.434  0.399  0.404       0.487    0.545
+0.3     0.459  0.425  0.434       0.501    0.567
+
+== SPECTF
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.680  0.656  0.686       0.664    0.726
+0.2     0.660  0.636  0.661       0.651    0.713
+0.3     0.713  0.685  0.708       0.702    0.787
+
+== AIR
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.246  0.224  0.227       0.261    0.311
+0.2     0.261  0.232  0.235       0.279    0.333
+0.3     0.279  0.241  0.245       0.296    0.348
+
+== GENE
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.951  0.952  0.942       0.889    0.933
+0.2     0.934  0.929  0.932       0.876    0.914
+0.3     0.936  0.930  0.936       0.872    0.904
+
+== GENEFULL
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.2     0.868  0.846  0.914       0.835    0.883
+
+== AIRFOIL
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.748  0.811  0.815       0.464    0.660
+0.2     0.793  0.856  0.848       0.559    0.725
+0.3     0.853  0.876  0.879       0.649    0.790
+
+== CONCRETE
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.588  0.658  0.646       0.417    0.555
+0.2     0.680  0.738  0.732       0.512    0.653
+0.3     0.767  0.811  0.804       0.590    0.740
+
+== ENB
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.546  0.585  0.588       0.502    0.532
+0.2     0.553  0.590  0.594       0.505    0.536
+0.3     0.587  0.623  0.618       0.528    0.562
+
+== AUTOMPG
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.487  0.556  0.536       0.428    0.513
+0.2     0.517  0.548  0.558       0.443    0.527
+0.3     0.547  0.582  0.580       0.478    0.548
+
+== CALIFORNIA
+method  ASLMI   DURR   MICE  MissForest  RF-MICE
+rate                                            
+0.1     0.669  0.713  0.697       0.607    0.774
+0.2     0.720  0.791  0.794       0.625    0.731
+0.3     0.830  0.867  0.854       0.790    0.907
